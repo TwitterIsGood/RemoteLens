@@ -1,0 +1,1566 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "comment": "Bundle display name",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "远岚"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚"
+          }
+        }
+      }
+    },
+    "CFBundleName": {
+      "comment": "Bundle name",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "RemoteLens"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens"
+          }
+        }
+      }
+    },
+    "NSLocalNetworkUsageDescription": {
+      "comment": "Privacy - Local Network Usage Description",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يبحث RemoteLens عن أجهزة Mac على الشبكة المحلية ويتصل بها."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens намира компютри Mac в локалната Ви мрежа и се свързва с тях."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens-এর মাধ্যমে আপনি আপনার লোকাল নেটওয়ার্কে থাকা Mac খুঁজে সেগুলিতে কানেক্ট করতে পারবেন।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’app RemoteLens cerca Macs a la xarxa local i s’hi connecta."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikace RemoteLens vyhledává Macy ve vaší místní síti a připojuje se k nim."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens finder og opretter forbindelse til Mac-computere på dit lokale netværk."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens sucht Mac-Computer in deinem lokalen Netzwerk und stellt eine Verbindung zu ihnen her."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το RemoteLens εντοπίζει και συνδέεται σε υπολογιστές Mac στο τοπικό σας δίκτυο."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "RemoteLens finds and connects to Macs on your local network."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens busca los Mac de la red local y se conecta a ellos."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens busca computadoras Mac en tu red local y se conecta a ellas."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens etsii lähiverkossasi olevia Maceja ja yhdistää niihin."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens recherche les Mac de votre réseau local et s’y connecte."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’app RemoteLens recherche les Mac de votre réseau local et s’y connecte."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens તમારા લોકલ નેટવર્ક પરના Mac શોધે છે અને તેમની સાથે કનેક્ટ કરે છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "‏RemoteLens מאתר מחשבי Mac ברשת המקומית ומתחבר אליהם."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens आपके स्थानीय नेटवर्क पर Mac ढूँढता है और उनसे कनेक्ट होता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens pronalazi Mac računala na vašoj lokalnoj mreži i spaja se na njih."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A RemoteLens megkeresi a helyi hálózaton lévő Mac gépeket, és kapcsolódik hozzájuk."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens mencari dan terhubung ke Mac di jaringan lokal Anda."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens cerca i Mac sulla rete locale e si connette a essi."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLensは、ローカルネットワーク上のMacを検出して接続します。"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens жергілікті желідегі Mac компьютерлерін тауып, оларға қосылады."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens ಆ್ಯಪ್ ನಿಮ್ಮ ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿರುವ Macಗಳನ್ನು ಹುಡುಕುತ್ತದೆ ಮತ್ತು ಅವುಗಳಿಗೆ ಕನೆಕ್ಟ್ ಆಗುತ್ತದೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens은 로컬 네트워크에 있는 Mac을 찾아 연결합니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„RemoteLens” randa „Mac” kompiuterius jūsų vietiniame tinkle ir prie jų prisijungia."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens നിങ്ങളുടെ ലോക്കൽ നെറ്റ്‌വർക്കിലെ Mac-കൾ കണ്ടെത്തി അവയിലേക്ക് കണക്റ്റ് ചെയ്യുന്നു."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens तुमच्या स्थानिक नेटवर्कवरील Mac शोधते आणि त्यांच्याशी कनेक्ट करते."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens mencari dan menyambung ke Mac pada rangkaian setempat anda."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens finner og kobler til Mac-maskiner på det lokale nettverket."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens zoekt naar Macs in je lokale netwerk en maakt er verbinding mee."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens ଆପଣଙ୍କ ସ୍ଥାନୀୟ ନେଟ୍‌ୱର୍କ୍‌ରେ ଥିବା Mac ଖୋଜେ ଏବଂ ସେଗୁଡ଼ିକ ସହ ସଂଯୋଗ କରେ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens ਤੁਹਾਡੇ ਸਥਾਨਕ ਨੈੱਟਵਰਕ 'ਤੇ Mac ਲੱਭਦੀ ਹੈ ਅਤੇ ਉਹਨਾਂ ਨਾਲ ਕਨੈਕਟ ਕਰਦੀ ਹੈ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacja RemoteLens wyszukuje komputery Mac w Twojej sieci lokalnej i łączy się z nimi."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O RemoteLens encontra Macs na rede local e se conecta a eles."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O RemoteLens encontra Macs na rede local e liga‑se a eles."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicația RemoteLens găsește computerele Mac din rețeaua locală și se conectează la acestea."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens находит компьютеры Mac в локальной сети и подключается к ним."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apka RemoteLens vyhľadáva Macy v lokálnej sieti a pripája sa k nim."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacija RemoteLens poišče računalnike Mac v vašem lokalnem omrežju in se z njimi poveže."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens hittar och ansluter till Mac-datorer i ditt lokala nätverk."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens உங்கள் உள்ளூர் நெட்வொர்க்கில் உள்ள Macகளைக் கண்டறிந்து அவற்றுடன் இணைக்கும்."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens మీ లోకల్ నెట్‌వర్క్‌లోని Macలను కనుగొని, వాటికి కనెక్ట్ అవుతుంది."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens จะค้นหาและเชื่อมต่อกับ Mac บนเครือข่ายในพื้นที่ของคุณ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens yerel ağınızdaki Mac’leri bulur ve onlara bağlanır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Програма RemoteLens знаходить компʼютери Mac у локальній мережі та підʼєднується до них."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "‏RemoteLens کے ذریعے آپ کے مقامی نیٹ ورک پر موجود Mac تلاش کیے جاتے ہیں اور ان سے کنکٹ کیا جاتا ہے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens tìm và kết nối với các máy Mac trên mạng cục bộ của bạn."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚 會尋找並連線到本地網絡上的 Mac。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚 会查找并连接本地网络上的 Mac。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚 會尋找並連線到區域網路上的 Mac。"
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription": {
+      "comment": "Privacy - Location When In Use Usage Description",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحصل RemoteLens على موقعك التقريبي فقط لمواصلة مشاركة شاشة هذا الجهاز أثناء استخدامك لتطبيقات أخرى أو عندما يكون الجهاز مقفلًا. ولا يحتفظ بموقعك ولا يرسله إلى أي مكان."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens получава приблизителното Ви местоположение само за да продължи да споделя екрана на това устройство, докато използвате други приложения или устройството е заключено. Приложението не съхранява местоположението Ви и не го изпраща никъде."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনি অন্য অ্যাপ ব্যবহার করার সময় বা ডিভাইস লক থাকা অবস্থায় এই ডিভাইসের স্ক্রিন শেয়ার করা চালু রাখার জন্যই শুধু RemoteLens-এ আপনার আনুমানিক লোকেশন নেওয়া হয়। আপনার লোকেশন সেভ করে রাখা বা কোথাও পাঠানো হয় না।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’app RemoteLens obté la teva ubicació aproximada només per poder continuar compartint la pantalla d’aquest dispositiu mentre utilitzes altres apps o mentre el dispositiu està bloquejat. No desa la ubicació ni l’envia enlloc."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikace RemoteLens zjišťuje vaši přibližnou polohu pouze proto, aby mohla dál sdílet obrazovku tohoto zařízení, když používáte jiné aplikace nebo je zařízení zamknuté. Vaši polohu neukládá ani ji nikam neodesílá."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens henter kun din omtrentlige lokalitet for at kunne fortsætte med at dele skærmen på denne enhed, mens du bruger andre apps, eller mens enheden er låst. Lokaliteten bliver hverken gemt eller sendt nogen steder hen."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens ruft deinen ungefähren Standort nur ab, um den Bildschirm dieses Geräts weiterhin freizugeben, während du andere Apps verwendest oder das Gerät gesperrt ist. Dein Standort wird weder aufbewahrt noch irgendwohin gesendet."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το RemoteLens λαμβάνει την κατά προσέγγιση τοποθεσία σας μόνο για να συνεχίζει την κοινή χρήση της οθόνης αυτής της συσκευής ενώ χρησιμοποιείτε άλλες εφαρμογές ή όταν η συσκευή είναι κλειδωμένη. Δεν διατηρεί την τοποθεσία σας ούτε τη στέλνει πουθενά."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "RemoteLens gets your approximate location only to keep sharing this device’s screen while you use other apps or the device is locked. It doesn’t keep your location or send it anywhere."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens obtiene tu ubicación aproximada solo para seguir compartiendo la pantalla de este dispositivo mientras usas otras apps o el dispositivo está bloqueado. No guarda tu ubicación ni la envía a ningún sitio."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens obtiene tu ubicación aproximada sólo para seguir compartiendo la pantalla de este dispositivo mientras usas otras apps o cuando el dispositivo está bloqueado. No guarda tu ubicación ni la envía a ningún lugar."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens hakee likimääräisen sijaintisi vain, jotta tämän laitteen näytön jakaminen voi jatkua, kun käytät muita appeja tai laite on lukittuna. Se ei tallenna sijaintiasi eikä lähetä sitä minnekään."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens obtient votre position approximative uniquement pour continuer à partager l’écran de cet appareil lorsque vous utilisez d’autres apps ou que l’appareil est verrouillé. L’app ne conserve pas votre position et ne l’envoie nulle part."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’app RemoteLens obtient votre position approximative uniquement pour continuer à partager l’écran de cet appareil lorsque vous utilisez d’autres apps ou que l’appareil est verrouillé. Elle ne conserve pas votre position et ne l’envoie nulle part."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "તમે અન્ય ઍપનો ઉપયોગ કરો અથવા ડિવાઇસ લૉક હોય ત્યારે આ ડિવાઇસની સ્ક્રીન શેર કરવાનું ચાલુ રાખવા માટે જ RemoteLens તમારું અંદાજિત સ્થાન મેળવે છે. તે તમારું સ્થાન સાચવતું નથી કે ક્યાંય મોકલતું નથી."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "‏RemoteLens מקבל את המיקום המשוער שלך רק כדי להמשיך לשתף את המסך של המכשיר הזה בזמן שימוש ביישומים אחרים או כשהמכשיר נעול. המיקום לא נשמר ולא נשלח לשום מקום."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "जब आप अन्य ऐप्स का उपयोग करते हैं या डिवाइस लॉक होता है, तब इस डिवाइस की स्क्रीन शेयर करते रहने के लिए ही RemoteLens आपकी अनुमानित लोकेशन प्राप्त करता है। यह आपकी लोकेशन न तो सहेजता है और न ही उसे कहीं भेजता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacija RemoteLens dohvaća vašu približnu lokaciju samo kako bi nastavila dijeliti zaslon ovog uređaja dok upotrebljavate druge aplikacije ili je uređaj zaključan. Ne sprema vašu lokaciju niti je bilo kamo šalje."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A RemoteLens csak azért kéri le az Ön hozzávetőleges helyzetét, hogy továbbra is megoszthassa az eszköz képernyőjét, amíg Ön más appokat használ, vagy az eszköz le van zárva. A helyadatokat nem tárolja, és sehová sem küldi el."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens mendapatkan lokasi perkiraan Anda hanya untuk terus membagikan layar perangkat ini saat Anda menggunakan app lain atau saat perangkat terkunci. RemoteLens tidak menyimpan lokasi Anda atau mengirimkannya ke mana pun."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens ottiene la tua posizione approssimativa solo per continuare a condividere lo schermo di questo dispositivo mentre usi altre app o il dispositivo è bloccato. Non memorizza la tua posizione e non la invia da nessuna parte."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLensは、ほかのアプリを使用しているときやデバイスがロックされているときにもこのデバイスの画面の共有を続けるためだけに、おおよその位置情報を取得します。位置情報を保存したり、どこかに送信したりすることはありません。"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens басқа қолданбаларды пайдаланып жатқанда немесе құрылғы құлыпталғанда осы құрылғының экранын бөлісуді жалғастыру үшін ғана шамамен орналасуыңызды алады. Ол орналасуыңызды сақтамайды және ешқайда жібермейді."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ನೀವು ಇತರ ಆ್ಯಪ್‌ಗಳನ್ನು ಬಳಸುತ್ತಿರುವಾಗ ಅಥವಾ ಸಾಧನ ಲಾಕ್ ಆಗಿರುವಾಗ ಈ ಸಾಧನದ ಸ್ಕ್ರೀನ್ ಹಂಚಿಕೊಳ್ಳುವುದನ್ನು ಮುಂದುವರಿಸಲು ಮಾತ್ರ RemoteLens ಆ್ಯಪ್ ನಿಮ್ಮ ಅಂದಾಜು ಸ್ಥಳವನ್ನು ಪಡೆಯುತ್ತದೆ. ಇದು ನಿಮ್ಮ ಸ್ಥಳವನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ ಅಥವಾ ಎಲ್ಲಿಗೂ ಕಳುಹಿಸುವುದಿಲ್ಲ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens은 다른 앱을 사용하거나 기기가 잠겨 있는 동안에도 이 기기의 화면을 계속 공유하기 위해서만 사용자의 대략적인 위치를 가져옵니다. 위치 정보를 보관하거나 다른 곳으로 전송하지 않습니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„RemoteLens” nustato apytikslę jūsų vietovę tik tam, kad galėtų toliau bendrinti šio įrenginio ekraną, kai naudojate kitas programas arba įrenginys užrakintas. Programa nesaugo jūsų vietovės ir niekur jos nesiunčia."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "നിങ്ങൾ മറ്റ് ആപ്പുകൾ ഉപയോഗിക്കുമ്പോഴോ ഡിവൈസ് ലോക്ക് ചെയ്തിരിക്കുമ്പോഴോ ഈ ഡിവൈസിന്റെ സ്ക്രീൻ പങ്കിടുന്നത് തുടരാൻ മാത്രമാണ് RemoteLens നിങ്ങളുടെ ഏകദേശ ലൊക്കേഷൻ ലഭ്യമാക്കുന്നത്. ഇത് നിങ്ങളുടെ ലൊക്കേഷൻ സൂക്ഷിക്കുകയോ എവിടേക്കും അയയ്ക്കുകയോ ചെയ്യുന്നില്ല."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तुम्ही इतर ॲप वापरत असताना किंवा डिव्हाइस लॉक असताना या डिव्हाइसची स्क्रीन शेअर करत राहण्यासाठीच RemoteLens तुमचे अंदाजे स्थान मिळवते. ते तुमचे स्थान साठवत नाही किंवा कुठेही पाठवत नाही."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens mendapatkan lokasi anggaran anda hanya untuk terus berkongsi skrin peranti ini semasa anda menggunakan app lain atau semasa peranti dikunci. Ia tidak menyimpan lokasi anda atau menghantarnya ke mana-mana."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens henter omtrentlig posisjon bare for å fortsette å dele skjermen på denne enheten mens du bruker andre apper eller enheten er låst. Posisjonen lagres ikke og sendes ingen steder."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens gebruikt je geschatte locatie alleen om het scherm van dit apparaat te blijven delen terwijl je andere apps gebruikt of het apparaat is vergrendeld. Je locatie wordt niet bewaard en nergens naartoe verstuurd."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଆପଣ ଅନ୍ୟ ଆପ୍ ବ୍ୟବହାର କରୁଥିବା ସମୟରେ କିମ୍ବା ଡିଭାଇସ୍ ଲକ୍ ଥିବା ସମୟରେ ଏହି ଡିଭାଇସ୍‌ର ସ୍କ୍ରିନ୍ ଶେୟାର୍ କରିବା ଜାରି ରଖିବା ପାଇଁ ହିଁ RemoteLens ଆପଣଙ୍କ ଆନୁମାନିକ ଲୋକେଶନ୍ ପାଏ। ଏହା ଆପଣଙ୍କ ଲୋକେଶନ୍ ସେଭ୍ କରେ ନାହିଁ କିମ୍ବା କୌଣସି ସ୍ଥାନକୁ ପଠାଏ ନାହିଁ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens ਤੁਹਾਡਾ ਅੰਦਾਜ਼ਨ ਟਿਕਾਣਾ ਸਿਰਫ਼ ਇਸ ਲਈ ਪ੍ਰਾਪਤ ਕਰਦੀ ਹੈ ਤਾਂ ਜੋ ਤੁਹਾਡੇ ਵੱਲੋਂ ਹੋਰ ਐਪਾਂ ਵਰਤਣ ਵੇਲੇ ਜਾਂ ਡਿਵਾਈਸ ਲਾਕ ਹੋਣ 'ਤੇ ਵੀ ਇਸ ਡਿਵਾਈਸ ਦੀ ਸਕਰੀਨ ਸਾਂਝੀ ਹੁੰਦੀ ਰਹੇ। ਇਹ ਤੁਹਾਡਾ ਟਿਕਾਣਾ ਨਾ ਤਾਂ ਰੱਖਿਅਤ ਕਰਦੀ ਹੈ ਅਤੇ ਨਾ ਹੀ ਇਸਨੂੰ ਕਿਤੇ ਭੇਜਦੀ ਹੈ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacja RemoteLens pobiera Twoją przybliżoną lokalizację tylko po to, aby nadal udostępniać ekran tego urządzenia, gdy korzystasz z innych aplikacji lub urządzenie jest zablokowane. Nie przechowuje Twojej lokalizacji ani nigdzie jej nie wysyła."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O RemoteLens obtém sua localização aproximada apenas para continuar compartilhando a tela deste dispositivo enquanto você usa outros apps ou quando o dispositivo está bloqueado. Ele não armazena sua localização nem a envia para lugar nenhum."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O RemoteLens obtém a sua localização aproximada apenas para continuar a partilhar o ecrã deste dispositivo enquanto usa outras aplicações ou quando o dispositivo está bloqueado. A localização não é guardada nem enviada para lado nenhum."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicația RemoteLens obține locația aproximativă doar pentru a continua partajarea ecranului acestui dispozitiv în timp ce utilizați alte aplicații sau dispozitivul este blocat. Aplicația nu stochează locația și nu o trimite nicăieri."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens получает приблизительную геопозицию только для того, чтобы продолжать общий доступ к экрану этого устройства, пока Вы используете другие приложения или устройство заблокировано. Приложение не сохраняет геопозицию и никуда ее не передает."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apka RemoteLens získava vašu približnú polohu iba na to, aby mohla ďalej zdieľať obrazovku tohto zariadenia, keď používate iné apky alebo je zariadenie zamknuté. Polohu neukladá ani ju nikam neodosiela."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacija RemoteLens pridobi vašo približno lokacijo samo zato, da lahko še naprej deli zaslon te naprave, medtem ko uporabljate druge aplikacije ali je naprava zaklenjena. Vaše lokacije ne shranjuje in je nikamor ne pošilja."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens hämtar din ungefärliga plats endast för att kunna fortsätta dela skärmen på den här enheten medan du använder andra appar eller när enheten är låst. Din plats sparas inte och skickas inte någonstans."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நீங்கள் பிற ஆப்ஸைப் பயன்படுத்தும்போதோ சாதனம் பூட்டப்பட்டிருக்கும்போதோ இந்தச் சாதனத்தின் திரையைத் தொடர்ந்து பகிர்வதற்காக மட்டுமே RemoteLens உங்கள் தோராயமான இருப்பிடத்தைப் பெறுகிறது. இது உங்கள் இருப்பிடத்தைச் சேமிப்பதோ எங்கும் அனுப்புவதோ இல்லை."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "మీరు ఇతర యాప్‌లను ఉపయోగిస్తున్నప్పుడు లేదా డివైజ్ లాక్ అయి ఉన్నప్పుడు కూడా ఈ డివైజ్ స్క్రీన్‌ను షేర్ చేస్తూ ఉండటానికి మాత్రమే RemoteLens మీ సుమారు లొకేషన్‌ను పొందుతుంది. ఇది మీ లొకేషన్‌ను సేవ్ చేయదు, ఎక్కడికీ పంపదు."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens จะรับตำแหน่งที่ตั้งโดยประมาณของคุณเพื่อให้แชร์หน้าจอของอุปกรณ์นี้ต่อไปได้ขณะที่คุณใช้แอปอื่นหรือขณะที่อุปกรณ์ล็อคอยู่เท่านั้น RemoteLens จะไม่เก็บตำแหน่งที่ตั้งของคุณหรือส่งไปที่ใดๆ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens yaklaşık konumunuzu yalnızca siz başka uygulamaları kullanırken veya aygıt kilitliyken bu aygıtın ekranını paylaşmayı sürdürmek için alır. Konumunuzu saklamaz veya hiçbir yere göndermez."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Програма RemoteLens отримує приблизну локацію лише для того, щоб і далі поширювати екран цього пристрою, коли ви користуєтеся іншими програмами або пристрій замкнено. Вона не зберігає дані про локацію й нікуди їх не надсилає."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "‏RemoteLens کی طرف سے آپ کا تقریبی مقام صرف اس لیے حاصل کیا جاتا ہے تاکہ دیگر ایپ استعمال کرنے یا ڈیوائس لاک ہونے کے دوران بھی اس ڈیوائس کی اسکرین شیئر ہوتی رہے۔ آپ کا مقام نہ تو محفوظ کیا جاتا ہے اور نہ ہی کہیں بھیجا جاتا ہے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens chỉ lấy vị trí gần đúng của bạn để tiếp tục chia sẻ màn hình của thiết bị này khi bạn sử dụng các ứng dụng khác hoặc khi thiết bị bị khóa. Ứng dụng không lưu giữ vị trí của bạn và không gửi vị trí đi bất kỳ đâu."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚 取得你的大約位置，僅用於在你使用其他 App 或裝置鎖定時繼續共享此裝置的螢幕。它不會保留你的位置，也不會將位置傳送到任何地方。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚 获取你的大致位置，只是为了在你使用其他 App 或锁定设备时继续共享此设备的屏幕。它不会保存你的位置，也不会把位置发送到任何地方。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚 取得你的大約位置，僅用於在你使用其他 App 或裝置鎖定時繼續共享此裝置的螢幕。它不會保留你的位置，也不會將位置傳送到任何地方。"
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "comment": "Privacy - Microphone Usage Description",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يرسل RemoteLens صوتك إلى جهاز الكمبيوتر المتصل به."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens изпраща гласа Ви към компютъра, с който сте свързани."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens-এর মাধ্যমে আপনার কণ্ঠস্বর সংযুক্ত কম্পিউটারে পাঠানো হয়।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’app RemoteLens envia la teva veu a l’ordinador al qual estàs connectat."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikace RemoteLens odesílá váš hlas do počítače, ke kterému jste připojeni."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens sender din stemme til den computer, du har forbindelse til."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens sendet deine Stimme an den Computer, mit dem du verbunden bist."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το RemoteLens στέλνει τη φωνή σας στον υπολογιστή με τον οποίο είστε συνδεδεμένοι."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "RemoteLens sends your voice to the computer you’re connected to."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens envía tu voz al ordenador al que estás conectado."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens envía tu voz a la computadora a la que estás conectado."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens lähettää äänesi tietokoneeseen, johon olet yhteydessä."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens envoie votre voix à l’ordinateur auquel vous êtes connecté."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’app RemoteLens envoie votre voix à l’ordinateur auquel vous êtes connecté."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens તમારો અવાજ તમે જેની સાથે કનેક્ટ થયેલા છો તે કંપ્યૂટર પર મોકલે છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "‏RemoteLens שולח את הקול שלך למחשב שאליו התחברת."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens आपकी आवाज़ उस कंप्यूटर पर भेजता है जिससे आप कनेक्ट हैं।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens šalje vaš glas na računalo s kojim ste povezani."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A RemoteLens elküldi a hangját arra a számítógépre, amelyhez csatlakozik."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens mengirimkan suara Anda ke komputer yang sedang terhubung."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens invia la tua voce al computer a cui sei connesso."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLensは、音声を接続先のコンピュータに送信します。"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens дауысыңызды қосылған компьютерге жібереді."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens ಆ್ಯಪ್ ನಿಮ್ಮ ಧ್ವನಿಯನ್ನು ನೀವು ಸಂಪರ್ಕಗೊಂಡಿರುವ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಕಳುಹಿಸುತ್ತದೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens은 사용자의 음성을 연결된 컴퓨터로 전송합니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„RemoteLens” siunčia jūsų balsą į kompiuterį, prie kurio esate prisijungę."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens നിങ്ങളുടെ ശബ്ദം നിങ്ങൾ കണക്റ്റ് ചെയ്ത കമ്പ്യൂട്ടറിലേക്ക് അയയ്ക്കുന്നു."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens तुमचा आवाज तुम्ही कनेक्ट केलेल्या कॉंप्युटरला पाठवते."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens menghantar suara anda ke komputer yang anda sambungkan."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens sender stemmen din til datamaskinen du er koblet til."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens verstuurt je stem naar de computer waarmee je verbonden bent."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens ଆପଣଙ୍କ ସ୍ବର ଆପଣ ସଂଯୁକ୍ତ ଥିବା କମ୍ପ୍ୟୁଟର୍‌କୁ ପଠାଏ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens ਤੁਹਾਡੀ ਅਵਾਜ਼ ਨੂੰ ਉਸ ਕੰਪਿਊਟਰ 'ਤੇ ਭੇਜਦੀ ਹੈ ਜਿਸ ਨਾਲ ਤੁਸੀਂ ਕਨੈਕਟ ਹੋ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacja RemoteLens wysyła Twój głos do komputera, z którym masz połączenie."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O RemoteLens envia sua voz para o computador ao qual você está conectado."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O RemoteLens envia a sua voz para o computador ao qual está ligado."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicația RemoteLens trimite vocea dvs. către computerul la care sunteți conectat."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens передает Ваш голос на компьютер, к которому Вы подключены."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apka RemoteLens odosiela váš hlas do počítača, ku ktorému ste pripojení."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacija RemoteLens pošilja vaš glas v računalnik, s katerim ste povezani."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens skickar din röst till datorn du är ansluten till."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens உங்கள் குரலை நீங்கள் இணைந்துள்ள கம்ப்யூட்டருக்கு அனுப்பும்."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens మీ వాయిస్‌ను మీరు కనెక్ట్ అయిన కంప్యూటర్‌కు పంపుతుంది."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens จะส่งเสียงของคุณไปยังคอมพิวเตอร์ที่คุณเชื่อมต่ออยู่"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens sesinizi bağlı olduğunuz bilgisayara gönderir."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Програма RemoteLens надсилає ваш голос на компʼютер, до якого ви підключені."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آپ کی آواز RemoteLens کے ذریعے اس کمپیوٹر کو بھیجی جاتی ہے جس سے آپ منسلک ہیں۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RemoteLens gửi giọng nói của bạn tới máy tính bạn đang kết nối."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚 會將你的聲音傳送到已連接的電腦。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚 会将你的声音发送到已连接的电脑。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远岚 會將你的聲音傳送到已連線的電腦。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
