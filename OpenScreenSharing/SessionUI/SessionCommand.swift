@@ -7,6 +7,7 @@ enum SessionCommand: String, CaseIterable, Identifiable {
     case nativeTouch
     case observe = "control"
     case pointerLock, keyboard
+    case fillPassword
     case missionControl, appWindows, showDesktop, launchpad
     case home, appSwitcher, lock
     case clipboard
@@ -28,6 +29,7 @@ enum SessionCommand: String, CaseIterable, Identifiable {
         case .pointerLock: "Pointer Lock"
         case .nativeTouch: "Native Touch"
         case .keyboard: "Keyboard"
+        case .fillPassword: "Fill Password and Return"
         case .missionControl, .appWindows, .showDesktop, .launchpad: systemCommand!.title
         case .home: "Home Screen"
         case .appSwitcher: "App Switcher"
@@ -51,6 +53,7 @@ enum SessionCommand: String, CaseIterable, Identifiable {
         case .pointerLock: "computermouse"
         case .nativeTouch: "hand.tap"
         case .keyboard: "keyboard"
+        case .fillPassword: "key.fill"
         case .missionControl, .appWindows, .showDesktop, .launchpad: systemCommand!.systemImage
         case .home: "house"
         case .appSwitcher: if #available(iOS 18, *) { "iphone.app.switcher" } else { "square.stack" }
@@ -64,8 +67,8 @@ enum SessionCommand: String, CaseIterable, Identifiable {
         switch self {
         case .zoomMode, .scale, .displays, .quality, .resolution, .hdr: .view
         case .audio, .sendAudio: .sound
-        case .observe, .pointerLock, .nativeTouch, .keyboard, .missionControl, .appWindows, .showDesktop,
-            .launchpad, .home, .appSwitcher, .lock:
+        case .observe, .pointerLock, .nativeTouch, .keyboard, .fillPassword, .missionControl, .appWindows,
+            .showDesktop, .launchpad, .home, .appSwitcher, .lock:
             .control
         case .clipboard: .clipboard
         case .debugInfo: .debug
@@ -88,6 +91,7 @@ enum SessionCommand: String, CaseIterable, Identifiable {
         case .displays, .quality, .resolution, .hdr: platform != .iOS
         case .missionControl, .appWindows, .showDesktop, .launchpad: platform == .mac
         case .zoomMode, .scale, .audio, .sendAudio, .observe, .pointerLock, .clipboard, .debugInfo: true
+        case .fillPassword: platform != .iOS
         #if os(iOS)
         case .keyboard: true
         case .nativeTouch: platform == .pc
@@ -115,6 +119,7 @@ enum SessionCommand: String, CaseIterable, Identifiable {
                 && controller.networkSupportsHDR
         case .observe: return offers(.control) && offers(.observe)
         case .keyboard, .lock: return offers(.control)
+        case .fillPassword: return controller.hasSavedPassword
         case .nativeTouch: return capabilities.contains(.touch)
         #if os(iOS)
         case .pointerLock: return offers(.control) && PointerLock.hasMouse
@@ -141,6 +146,7 @@ enum SessionCommand: String, CaseIterable, Identifiable {
         case .nativeTouch, .keyboard, .missionControl, .appWindows, .showDesktop, .launchpad, .home,
             .appSwitcher, .lock:
             return controller.isControlling
+        case .fillPassword: return controller.isControlling && controller.hasSavedPassword
         }
     }
 }
@@ -256,6 +262,8 @@ struct SessionCommandView: View {
                     systemImage: controller.isKeyboardVisible ? "keyboard.chevron.compact.down" : "keyboard"
                 )
             }
+        case .fillPassword:
+            Button { controller.fillSavedPassword() } label: { label }
         case .missionControl, .appWindows, .showDesktop, .launchpad:
             let systemCommand = command.systemCommand!
             Button {

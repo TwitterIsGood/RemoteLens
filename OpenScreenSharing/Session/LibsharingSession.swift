@@ -375,6 +375,34 @@ nonisolated final class LibsharingRemoteSession: @unchecked Sendable {
         }
     }
 
+    /// Bring the high performance media stream back on the existing connection.
+    /// After the app was suspended the media leg is gone, but the RFB session
+    /// (and the Mac's virtual display) may still be alive.
+    func restoreHighPerformance() {
+        lock.lock()
+        let running = highPerformanceRunning
+        lock.unlock()
+        guard running else {
+            startHighPerformanceWithConnection()
+            return
+        }
+        guard let session, let options = try? highPerformanceOptions() else {
+            startHighPerformanceWithConnection()
+            return
+        }
+        lock.lock()
+        restartingHighPerformance = true
+        lock.unlock()
+        do {
+            try session.restartHighPerformance(options)
+        } catch {
+            lock.lock()
+            restartingHighPerformance = false
+            lock.unlock()
+            startHighPerformanceWithConnection()
+        }
+    }
+
     func sendMicrophoneAudio(_ data: Data) {
         try? session?.sendMicrophoneAudio(data)
     }

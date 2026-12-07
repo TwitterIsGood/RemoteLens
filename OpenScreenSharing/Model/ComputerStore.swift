@@ -200,6 +200,7 @@ final class ComputerStore {
         let username = connection.username.isEmpty ? nil : connection.username
         return try database.write { db in
             var computer: Computer
+            var created = false
             if let id = connection.computerID, let saved = try Computer.fetchOne(db, key: id) {
                 computer = saved
             } else if let saved = try Self.computer(
@@ -209,6 +210,7 @@ final class ComputerStore {
             } else {
                 computer = Computer(name: connection.name, address: connection.address, remoteProtocol: connection.remoteProtocol)
                 computer.remember(connection.memory)
+                created = true
             }
             if let username, computer.username != username {
                 computer.username = username
@@ -230,7 +232,13 @@ final class ComputerStore {
             }
             computer.lastConnected = Date()
             computer.remoteProtocol = connection.remoteProtocol
-            computer.usesHighPerformance = connection.usesHighPerformance
+            // A runtime fallback (the media stream could not start) must not
+            // rewrite the user's saved protocol choice. Otherwise one bad
+            // network turns an Apple VNC connection into plain VNC for good,
+            // and the Mac never gets its virtual display again.
+            if created {
+                computer.usesHighPerformance = connection.usesHighPerformance
+            }
             if let device = connection.device {
                 computer.apply(device)
             }

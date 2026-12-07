@@ -207,6 +207,7 @@ final class SessionController: Identifiable {
     @PerceptionIgnored private var holdsPointer = false
     @PerceptionIgnored private var remoteDragActive = false
     private var credentials: SessionCredentials?
+    @PerceptionIgnored private var sessionPassword: String?
     @PerceptionIgnored private var pressedKeys: [Int: MacKey] = [:]
     @PerceptionIgnored private var sentModifiers: [ModifierKey: MacKey] = [:]
     @PerceptionIgnored private var commandTapPending = false
@@ -245,6 +246,9 @@ final class SessionController: Identifiable {
     #endif
     @PerceptionIgnored private var reconnectsOnReturn = false
     @PerceptionIgnored private var restartsHighPerformanceOnReturn = false
+    @PerceptionIgnored private var keptSessionInBackground = false
+    @PerceptionIgnored private var sessionRestoredAt: TimeInterval = 0
+    @PerceptionIgnored private var virtualDisplayRevivals = 0
     @PerceptionIgnored private var hasConnected = false
     @PerceptionIgnored private var cursorAssets: MacCursorAssets?
     @PerceptionIgnored private var cursorAssetsAttempted = false
@@ -510,6 +514,22 @@ final class SessionController: Identifiable {
 
     private func connect(with credentials: SessionCredentials) {
         self.credentials = credentials
+        switch credentials {
+        case .account(_, let password), .vncPassword(let password):
+            sessionPassword = password
+        case .askForPermission, .noAuthentication:
+            sessionPassword = nil
+        }
+        // Every connection attempt starts from the saved protocol choice, the
+        // same way a fresh session does. A fallback from the previous attempt
+        // must not silently downgrade a reconnect: without High Performance
+        // the Mac also stops offering the virtual display, which leaves the
+        // physical landscape screen behind.
+        if route.remoteProtocol == .vnc, route.usesHighPerformance {
+            usesHighPerformance = true
+            highPerformanceDropped = false
+            highPerformanceBlockedByProxy = false
+        }
         var keepsAlive = false
         var disablesUDP = false
         if let computerID, let computer = store.computer(computerID) {
@@ -626,6 +646,10 @@ final class SessionController: Identifiable {
         probeTask?.cancel()
         probeTask = nil
         restartsHighPerformanceOnReturn = false
+        keptSessionInBackground = false
+        sessionPassword = nil
+        sessionRestoredAt = 0
+        virtualDisplayRevivals = 0
         highPerformanceBusy = false
         highPerformanceDropped = false
         highPerformanceBlockedByProxy = false
@@ -688,6 +712,13 @@ final class SessionController: Identifiable {
         activeWhenBackgrounded = false
         let restartsHighPerformance = restartsHighPerformanceOnReturn
         restartsHighPerformanceOnReturn = false
+        let keptSession = keptSessionInBackground
+        keptSessionInBackground = false
+        // Any media failure delivered on the way back belongs to the stream we
+        // suspended, not to the network that is up now. Date every return, not
+        // just the ones that kept the session, so a queued failure cannot turn
+        // a High Performance connection into a standard one.
+        sessionRestoredAt = ProcessInfo.processInfo.systemUptime
         if phase == .connected {
             if isVideo {
                 session?.requestKeyframe()
@@ -695,7 +726,12 @@ final class SessionController: Identifiable {
                 session?.requestRefresh()
             }
             sendChangedClipboard()
-            if restartsHighPerformance {
+            if keptSession, usesHighPerformance {
+                // The media stream does not survive suspension. Start a fresh
+                // one on the same connection so the Mac keeps the virtual
+                // display (and the windows on it) it already has.
+                session?.restoreHighPerformance()
+            } else if restartsHighPerformance {
                 restartHighPerformance()
             }
         } else if reconnectsOnReturn || wasActive && brokeInBackground {
@@ -729,6 +765,21 @@ final class SessionController: Identifiable {
         #if DEBUG || SIDELOAD
         if ServerController.shared.keepsAppRunning { return }
         #endif
+        // macOS removes the virtual display when the session ends, which reverts
+        // zoomed windows and re-lays them out when the next connection creates a
+        // fresh display. Keep the session (and the display) across suspension and
+        // restore the media stream on return. Other sessions keep the old
+        // behaviour of releasing everything while backgrounded.
+        //
+        // The display can outlive High Performance: a silent media stream falls
+        // back to standard pictures while the virtual display is still in use.
+        // What must survive is the display, so look at the display itself too.
+        if route.remoteProtocol != .rdp,
+            pictureMatchesWindow || displays.contains(where: { $0.isVirtual })
+        {
+            keptSessionInBackground = true
+            return
+        }
         reconnectsOnReturn = true
         teardown()
         phase = .reconnecting(attempt: 1)
@@ -933,6 +984,21 @@ final class SessionController: Identifiable {
         displaySelection = selection
         let screen = pipeline.screenSize
         virtualDisplayRequests.displaysDidChange(displays, framebufferWidth: screen.width, framebufferHeight: screen.height)
+        if displays.contains(where: { $0.isVirtual }) {
+            virtualDisplayRevivals = 0
+        }
+        // macOS drops the virtual display when the client stops reading the
+        // media stream (for example while the app is suspended) but keeps the
+        // rest of the session. Settling on the Mac's physical screen leaves a
+        // landscape desktop on a portrait phone, so ask for the display back.
+        if wantsVirtualDisplay, usesHighPerformance, phase == .connected, hasPicture, !isVideo,
+            !awaitsVirtualDisplay, !awaitsResolutionChange, virtualDisplayRequests.isIdle,
+            !displays.contains(where: { $0.isVirtual }), virtualDisplayRevivals < 2
+        {
+            virtualDisplayRevivals += 1
+            virtualDisplayRequests.stopWaiting()
+            requestVirtualDisplay()
+        }
         guard restoresDisplay, let chosen = chosenDisplay else { return }
         restoresDisplay = false
         let available =
@@ -977,6 +1043,17 @@ final class SessionController: Identifiable {
         if usesHighPerformance, failure.kind == .silent || failure.kind == .network {
             if sceneInBackground {
                 restartsHighPerformanceOnReturn = true
+                return
+            }
+            // The media leg does not survive suspension. A failure arriving
+            // right after the app returns belongs to the stream we suspended,
+            // not to a broken setup, so do not drop the virtual display's
+            // video. A reconnect already on its way restarts it by itself.
+            if ProcessInfo.processInfo.systemUptime - sessionRestoredAt < 10 {
+                sessionRestoredAt = 0
+                if phase == .connected {
+                    session?.restoreHighPerformance()
+                }
                 return
             }
             fallBackToStandardPicture(cause: failure)
@@ -1453,6 +1530,7 @@ final class SessionController: Identifiable {
 
     var isControlling: Bool { mode.controls && phase == .connected }
     var canTransferFiles: Bool { capabilities.contains(.fileTransfer) && phase == .connected }
+    var hasSavedPassword: Bool { !(sessionPassword ?? "").isEmpty }
 
     var loginName: String? {
         guard let username = credentials?.username, !username.isEmpty else { return nil }
@@ -2232,6 +2310,42 @@ final class SessionController: Identifiable {
         for _ in 0..<count { tapKey(.backspace) }
         let typed = insertText(text)
         return asText && typed
+    }
+
+    /// Types the password this session signed in with and presses Return.
+    /// The Mac's lock screen does not accept pasted text, so the password has
+    /// to arrive as keystrokes; the secure-input path is already ASCII-only,
+    /// which is also all a password field accepts.
+    func fillSavedPassword() {
+        guard isControlling, let password = sessionPassword, !password.isEmpty else { return }
+        guard !secureInput else {
+            sendLoginPassword(password)
+            return
+        }
+        // Typing a password where a text field is not focused would leave it
+        // in plain sight, so confirm once unless the server says the remote
+        // is in a secure input field.
+        alert = AlertState(
+            title: String(localized: "Fill Password?"),
+            message: String(localized: "The saved password will be typed at the remote cursor."),
+            actions: [
+                .init(label: String(localized: "Cancel"), role: .cancel) {},
+                .init(label: String(localized: "Fill and Press Return"), isDefault: true) { [weak self] in
+                    self?.sendLoginPassword(password)
+                },
+            ])
+    }
+
+    private func sendLoginPassword(_ password: String) {
+        guard isControlling else { return }
+        let ascii = password.filter(\.isASCII)
+        guard ascii.count == password.count else {
+            alert = AlertState(title: String(localized: "Password Fields Take Only English Characters"))
+            return
+        }
+        // Send the Return in the same batch as the characters; sending it
+        // separately can reach the Mac before the field has accepted them.
+        try? session?.sendText(ascii + "\r")
     }
 
     private func insertText(_ text: String) -> Bool {

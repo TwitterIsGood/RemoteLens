@@ -118156,6 +118156,50 @@
           }
         }
       }
+    },
+    "Fill Password and Return" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "填入密码并回车"
+          }
+        }
+      }
+    },
+    "Fill Password?" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "填入密码？"
+          }
+        }
+      }
+    },
+    "The saved password will be typed at the remote cursor." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已保存的密码会输入到远端光标所在的位置。"
+          }
+        }
+      }
+    },
+    "Fill and Press Return" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "填入并回车"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"
